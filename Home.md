@@ -1,0 +1,51 @@
+LC-Resonance-HHO-Generator Documentation Home page
+===============================================================================
+
+## Welcome to the LC-Resonance-HHO-Generator wiki!
+
+
+RDFLib is a `Python <http://python.org/>`_ library for working with 
+`RDF <http://www.w3.org/RDF>`_, a simple yet powerful language for 
+representing information.
+
+The library contains parsers and serializers for 
+`RDF/XML <http://www.w3.org/TR/rdf-syntax-grammar/>`_, 
+`N3 <http://www.w3.org/DesignIssues/Notation3>`_, 
+`NTriples <http://www.w3.org/TR/rdf-testcases/#ntriples>`_, 
+`Turtle <http://www.dajobe.org/2004/01/turtle/>`_, 
+`TriX <http://swdev.nokia.com/trix/trix.html>`_,
+`RDFa <http://www.w3.org/2006/07/SWD/RDFa/syntax/>`_ and 
+`Microdata <http://www.w3.org/html/wg/drafts/microdata/master/>`_.
+
+The library presents a Graph interface which can be backed by any
+one of a number of store implementations including: memory and Sleepycat/BerkeleyDB. 
+With extension projects, stores based on MySQL, SQLite, remote SPARQL Endpoints, etc. are also possible. 
+
+News
+----
+* 2012/01/19 - LC-Resonance-HHO-Generator 0.0.0 Currently Under Development! Main changes is full PlatformIO support as well as updated tests and documentation! (See `full changelog <http://rdflib.googlecode.com/hg-history/3.2.0/CHANGELOG>`_)
+* 2011/03/30 - We moved from SVN to Mercurial. Tags and the trunk was converted with full history, **BUT BRANCHES NOT**. If you need anything that was not converted, the SVN repository is still there at the same location, but please do not commit any new stuff there! 
+* 2011/03/21 - RDFLib 3.1 released! (`Changelog <http://rdflib.googlecode.com/svn/tags/3.1.0/CHANGELOG>`_)
+
+End Users
+---------
+General documentation and API docs are on `ReadTheDocs <http://readthedocs.org/docs/rdflib/>`_
+They are up-to-date wrt. to the latest state of the source repositories. Have a look at the `examples: </RDFLib/rdflib/tree/master/examples>`_ and also see the `RDFLib homepage <http://github.com/RDFLib/rdflib>`_ for more information on installing and learning RDFLib.
+
+Related Projects
+-----------------
+Many `related projects </RDFLib/rdflib/wiki/RelatedProjects>`_ exist that provide inference engines or additional store support for RDFLib.
+
+RDFLib Development
+------------------
+See the `Developer Guide <https://rdflib.readthedocs.org/en/latest/developers.html>`_, a guide for RDFLib developers to follow.
+
+Discuss
+-------
+
+There is a #rdflib irc channel on irc.freenode.net for anyone who wants to chat about RDFLib. See `freenode <http://freenode.net/>`_ for more information.
+
+There is also a Google group that is used as a `mailing list <http://groups.google.com/group/rdflib-dev>`_
+
+
+
